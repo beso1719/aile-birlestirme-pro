@@ -44,7 +44,7 @@ function fitCanvas() {
   H = jar.clientHeight;
   canvas.width = W;
   canvas.height = H;
-  S = W / 560;            // referans genişlik → küçük toplar, daha uzun oyun
+  S = W / 720;            // referans genişlik → daha küçük toplar, çok daha uzun oyun
   DROP_Y = H * 0.07;
   DEATH_Y = H * 0.12;
 }
